@@ -5805,7 +5805,7 @@
                     "id": 264734399,
                     "language": "Monkey C",
                     "license": null,
-                    "last_commit": "2024-03-05T18:24:31Z",
+                    "last_commit": "2026-11-28T20:18:55Z",
                     "open_issues": 0,
                     "owner": "stirnim",
                     "repo": "garmin-lastsplit",
@@ -7504,8 +7504,8 @@
             "id": 973282769,
             "language": "Python",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-27T21:34:21Z",
-            "open_issues": 44,
+            "last_commit": "2026-11-28T12:33:36Z",
+            "open_issues": 46,
             "owner": "openhab",
             "repo": "openhab-garmin",
             "stars": 7,
@@ -9957,7 +9957,7 @@
             "open_issues": 6,
             "owner": "house-of-abbey",
             "repo": "GarminHomeAssistant",
-            "stars": 382,
+            "stars": 383,
             "topics": [
               "garmin",
               "garmin-connect-iq",
@@ -15530,7 +15530,7 @@
             "open_issues": 0,
             "owner": "garmin",
             "repo": "connect-personal-api-python",
-            "stars": 119,
+            "stars": 121,
             "topics": []
           },
           "first_seen": "2026-11-24T07:03:17.270Z"
@@ -16229,7 +16229,7 @@
             "open_issues": 3,
             "owner": "Wewoc",
             "repo": "Garmin_Local_Archive",
-            "stars": 28,
+            "stars": 29,
             "topics": [
               "backup",
               "dashboard",
@@ -16300,7 +16300,7 @@
             "language": "TypeScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-27T22:45:28Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "KristianP26",
             "repo": "ble-scale-sync",
             "stars": 232,
@@ -16369,8 +16369,8 @@
             "id": 1076284670,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T04:53:52Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T06:50:51Z",
+            "open_issues": 3,
             "owner": "diegoscarabelli",
             "repo": "garmin-health-data",
             "stars": 136,
@@ -16590,10 +16590,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-25T10:07:43Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "arpanghosh8453",
             "repo": "garmin-grafana",
-            "stars": 3568,
+            "stars": 3569,
             "topics": [
               "database",
               "garmin",
@@ -16701,11 +16701,11 @@
             "id": 231597598,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-10-31T16:26:57Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T15:19:47Z",
+            "open_issues": 0,
             "owner": "cyberjunky",
             "repo": "python-garminconnect",
-            "stars": 3293,
+            "stars": 3296,
             "topics": [
               "fitness",
               "garmin",
@@ -16732,7 +16732,7 @@
             "open_issues": 4,
             "owner": "nrvim",
             "repo": "garmin-givemydata",
-            "stars": 173,
+            "stars": 175,
             "topics": []
           },
           "first_seen": "2026-09-11T01:23:58.354Z"
@@ -17114,7 +17114,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:54:49.943Z",
+    "last_updated": "2026-11-29T03:54:10.856Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Garmin application, both for Garmin devices and other tools",
@@ -17126,7 +17126,7 @@
       "open_issues": 2,
       "owner": "bombsimon",
       "repo": "awesome-garmin",
-      "stars": 395,
+      "stars": 396,
       "topics": [
         "awesome-list",
         "connect-iq",
