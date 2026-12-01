@@ -5,6 +5,27 @@
       "items": [
         {
           "node_type": "item",
+          "title": "SwissRailwayClock",
+          "description": "ahuggel/SwissRailwayClock",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An analog watchface for Garmin smartwatches, implementing the iconic Swiss railway clock design",
+            "homepage": null,
+            "id": 585893858,
+            "language": "Monkey C",
+            "license": "MIT",
+            "last_commit": "2026-11-24T04:11:24Z",
+            "open_issues": 2,
+            "owner": "ahuggel",
+            "repo": "SwissRailwayClock",
+            "stars": 35,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
           "title": "garmin-watchface-protomolecule",
           "description": "blotspot/garmin-watchface-protomolecule",
           "children": [],
@@ -43,32 +64,11 @@
             "id": 172134631,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-11-18T12:18:22Z",
+            "last_commit": "2026-11-30T18:59:25Z",
             "open_issues": 11,
             "owner": "samuelmr",
             "repo": "garmin-abouttime",
             "stars": 38,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "SwissRailwayClock",
-          "description": "ahuggel/SwissRailwayClock",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "An analog watchface for Garmin smartwatches, implementing the iconic Swiss railway clock design",
-            "homepage": null,
-            "id": 585893858,
-            "language": "Monkey C",
-            "license": "MIT",
-            "last_commit": "2026-11-24T04:11:24Z",
-            "open_issues": 2,
-            "owner": "ahuggel",
-            "repo": "SwissRailwayClock",
-            "stars": 35,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:02.136Z"
@@ -1131,30 +1131,30 @@
           "first_seen": "2026-08-28T07:03:02.136Z"
         },
         {
-          "node_type": "item",
-          "title": "garmin-watchface-40d-mip-power",
-          "description": "dryotta/garmin-watchface-40d-mip-power",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Watchface for Garmin Smartwatches - with low battery usage optimzations",
-            "homepage": null,
-            "id": 868561630,
-            "language": "Monkey C",
-            "license": "MIT",
-            "last_commit": "2024-11-23T23:22:41Z",
-            "open_issues": 0,
-            "owner": "dryotta",
-            "repo": "garmin-watchface-40d-mip-power",
-            "stars": 12,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
           "children": [
             {
               "children": [
+                {
+                  "node_type": "item",
+                  "title": "garmin-watchface-40d-mip-power",
+                  "description": "dryotta/garmin-watchface-40d-mip-power",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A Watchface for Garmin Smartwatches - with low battery usage optimzations",
+                    "homepage": null,
+                    "id": 868561630,
+                    "language": "Monkey C",
+                    "license": "MIT",
+                    "last_commit": "2024-11-23T23:22:41Z",
+                    "open_issues": 0,
+                    "owner": "dryotta",
+                    "repo": "garmin-watchface-40d-mip-power",
+                    "stars": 12,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T07:03:02.136Z"
+                },
                 {
                   "node_type": "item",
                   "title": "Rainforest",
@@ -2929,9 +2929,9 @@
                     "description": "Watchface for Garmin fenix chronos",
                     "homepage": null,
                     "id": 99512092,
-                    "language": null,
+                    "language": "Monkey C",
                     "license": "GPL-3.0",
-                    "last_commit": "2021-10-24T09:35:41Z",
+                    "last_commit": "2026-12-01T10:11:52Z",
                     "open_issues": 0,
                     "owner": "voseldop",
                     "repo": "timeless",
@@ -4997,8 +4997,54 @@
       "items": [
         {
           "node_type": "item",
+          "title": "garmin-lastsplit",
+          "description": "Last Split - a Garmin Connect IQ data field 2026‑11‑28 ⭐1",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Last Split - a Garmin Connect IQ data field",
+            "homepage": null,
+            "id": 264734399,
+            "language": "Monkey C",
+            "license": null,
+            "last_commit": "2026-11-28T20:18:55Z",
+            "open_issues": 0,
+            "owner": "stirnim",
+            "repo": "garmin-lastsplit",
+            "stars": 1,
+            "topics": [
+              "connect-iq",
+              "garmin",
+              "monkey-c"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "breadcrumb-garmin",
+          "description": "Garmin watch datafield that shows breadcrumb trail 2026‑11‑23 ⭐25",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Garmin watch datafield that shows breadcrumb trail",
+            "homepage": null,
+            "id": 945287588,
+            "language": "Monkey C",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-23T09:58:53Z",
+            "open_issues": 0,
+            "owner": "pauljohnston2025",
+            "repo": "breadcrumb-garmin",
+            "stars": 25,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
           "title": "SmartBikeLights",
-          "description": "Garmin application for ANT+ bike lights 2026‑11‑08 ⭐173",
+          "description": "Garmin application for ANT+ bike lights 2026‑11‑08 ⭐174",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -5117,27 +5163,6 @@
             "owner": "flocsy",
             "repo": "BodyBatteryDF",
             "stars": 1,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "breadcrumb-garmin",
-          "description": "Garmin watch datafield that shows breadcrumb trail 2026‑09‑28 ⭐26",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Garmin watch datafield that shows breadcrumb trail",
-            "homepage": null,
-            "id": 945287588,
-            "language": "Monkey C",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-23T09:58:53Z",
-            "open_issues": 0,
-            "owner": "pauljohnston2025",
-            "repo": "breadcrumb-garmin",
-            "stars": 25,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:02.136Z"
@@ -5789,31 +5814,6 @@
                       "shimano",
                       "shimano-steps",
                       "steps"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T07:03:02.136Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "garmin-lastsplit",
-                  "description": "Last Split - a Garmin Connect IQ data field 2024‑03‑05 ⭐1",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Last Split - a Garmin Connect IQ data field",
-                    "homepage": null,
-                    "id": 264734399,
-                    "language": "Monkey C",
-                    "license": null,
-                    "last_commit": "2026-11-28T20:18:55Z",
-                    "open_issues": 0,
-                    "owner": "stirnim",
-                    "repo": "garmin-lastsplit",
-                    "stars": 1,
-                    "topics": [
-                      "connect-iq",
-                      "garmin",
-                      "monkey-c"
                     ]
                   },
                   "first_seen": "2026-08-28T07:03:02.136Z"
@@ -7495,7 +7495,7 @@
         {
           "node_type": "item",
           "title": "openhab-garmin",
-          "description": "A Garmin widget that connects your wearable or cycling computer to openHAB, an open-source home automation platform. 2026‑11‑22 ⭐7",
+          "description": "A Garmin widget that connects your wearable or cycling computer to openHAB, an open-source home automation platform. 2026‑11‑30 ⭐7",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -7504,8 +7504,8 @@
             "id": 973282769,
             "language": "Python",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-28T12:33:36Z",
-            "open_issues": 46,
+            "last_commit": "2026-11-30T04:29:56Z",
+            "open_issues": 48,
             "owner": "openhab",
             "repo": "openhab-garmin",
             "stars": 7,
@@ -7520,8 +7520,29 @@
         },
         {
           "node_type": "item",
+          "title": "hasscontrol",
+          "description": "Simple garmin widget to control home assistant scenes 2026‑11‑26 ⭐272",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Simple garmin widget to control home assistant scenes",
+            "homepage": null,
+            "id": 574042600,
+            "language": "Monkey C",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-26T20:13:05Z",
+            "open_issues": 4,
+            "owner": "hatl",
+            "repo": "hasscontrol",
+            "stars": 272,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
           "title": "gopro-remote-connectiq",
-          "description": "Garmin ConnectIQ widget to control a GoPro from your wrist 2026‑11‑22 ⭐12",
+          "description": "Garmin ConnectIQ widget to control a GoPro from your wrist 2026‑11‑23 ⭐12",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -7652,27 +7673,6 @@
         },
         {
           "node_type": "item",
-          "title": "hasscontrol",
-          "description": "Simple garmin widget to control home assistant scenes 2026‑11‑12 ⭐268",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Simple garmin widget to control home assistant scenes",
-            "homepage": null,
-            "id": 574042600,
-            "language": "Monkey C",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-26T20:13:05Z",
-            "open_issues": 4,
-            "owner": "hatl",
-            "repo": "hasscontrol",
-            "stars": 272,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
           "title": "garmin-divesite-weather-widget",
           "description": "Show the Weather Conditions at Your Favourite Divesite as a Widget on Your Garmin Watch. 2026‑11‑09 ⭐3",
           "children": [],
@@ -7683,7 +7683,7 @@
             "id": 540959097,
             "language": "Monkey C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-09T21:55:45Z",
+            "last_commit": "2026-12-01T00:42:20Z",
             "open_issues": 0,
             "owner": "mikeller",
             "repo": "garmin-divesite-weather-widget",
@@ -7874,7 +7874,7 @@
         {
           "node_type": "item",
           "title": "Barcode-Wallet",
-          "description": "Display various type of barcodes (Simple barcode or 2D barcodes like QR code or Aztec code) 2026‑09‑08 ⭐75",
+          "description": "Display various type of barcodes (Simple barcode or 2D barcodes like QR code or Aztec code) 2026‑09‑08 ⭐76",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -8722,7 +8722,7 @@
                 {
                   "node_type": "item",
                   "title": "hasscontrol",
-                  "description": "Simple garmin widget to control home assistant scenes 2022‑12‑14 ⭐164",
+                  "description": "Simple garmin widget to control home assistant scenes 2022‑12‑14 ⭐165",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -9895,8 +9895,84 @@
       "items": [
         {
           "node_type": "item",
+          "title": "badminton",
+          "description": "Badminton application for Garmin watches 2026‑11‑29 ⭐37",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Badminton application for Garmin watches",
+            "homepage": "https://apps.garmin.com/en-US/apps/51606451-57e2-4f99-9420-2ba5a80b5df6",
+            "id": 36821858,
+            "language": "Monkey C",
+            "license": "Unlicense",
+            "last_commit": "2026-11-29T15:13:47Z",
+            "open_issues": 4,
+            "owner": "matco",
+            "repo": "badminton",
+            "stars": 37,
+            "topics": [
+              "badminton",
+              "connect-iq",
+              "garmin",
+              "monkey-c"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "garmin-christchurch-bus-widget",
+          "description": "Widget to Show Departures of Buses in Christchurch on Garmin Smart Watches 2026‑11‑27 ⭐6",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Widget to Show Departures of Buses in Christchurch on Garmin Smart Watches",
+            "homepage": null,
+            "id": 661281498,
+            "language": "Python",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T11:22:15Z",
+            "open_issues": 1,
+            "owner": "mikeller",
+            "repo": "garmin-christchurch-bus-widget",
+            "stars": 6,
+            "topics": [
+              "hacktoberfest"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GarminHomeAssistant",
+          "description": "Garmin application to provide a dashboard to control your Home Assistant 2026‑11‑25 ⭐385",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Garmin application to provide a dashboard to control your Home Assistant",
+            "homepage": "https://community.home-assistant.io/t/home-assistant-app-for-garmin/637348",
+            "id": 712437962,
+            "language": "Monkey C",
+            "license": "MIT",
+            "last_commit": "2026-11-25T21:55:22Z",
+            "open_issues": 6,
+            "owner": "house-of-abbey",
+            "repo": "GarminHomeAssistant",
+            "stars": 387,
+            "topics": [
+              "garmin",
+              "garmin-connect-iq",
+              "garmin-watch",
+              "home-assistant",
+              "home-automation"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
           "title": "garmin-qr",
-          "description": "Garmin IQ application to generate and display QR codes and barcodes 2026‑11‑22 ⭐8",
+          "description": "Garmin IQ application to generate and display QR codes and barcodes 2026‑11‑22 ⭐7",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -9914,56 +9990,6 @@
               "garmin",
               "garmin-sdk",
               "qrcode"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "garmin-christchurch-bus-widget",
-          "description": "Widget to Show Departures of Buses in Christchurch on Garmin Smart Watches 2026‑11‑22 ⭐6",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Widget to Show Departures of Buses in Christchurch on Garmin Smart Watches",
-            "homepage": null,
-            "id": 661281498,
-            "language": "Python",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-27T18:37:00Z",
-            "open_issues": 0,
-            "owner": "mikeller",
-            "repo": "garmin-christchurch-bus-widget",
-            "stars": 6,
-            "topics": [
-              "hacktoberfest"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GarminHomeAssistant",
-          "description": "Garmin application to provide a dashboard to control your Home Assistant 2026‑11‑20 ⭐380",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Garmin application to provide a dashboard to control your Home Assistant",
-            "homepage": "https://community.home-assistant.io/t/home-assistant-app-for-garmin/637348",
-            "id": 712437962,
-            "language": "Monkey C",
-            "license": "MIT",
-            "last_commit": "2026-11-25T21:55:22Z",
-            "open_issues": 6,
-            "owner": "house-of-abbey",
-            "repo": "GarminHomeAssistant",
-            "stars": 385,
-            "topics": [
-              "garmin",
-              "garmin-connect-iq",
-              "garmin-watch",
-              "home-assistant",
-              "home-automation"
             ]
           },
           "first_seen": "2026-08-28T07:03:02.136Z"
@@ -10116,7 +10142,7 @@
         {
           "node_type": "item",
           "title": "fta-garmin-companion",
-          "description": "Android and Garmin watch apps for monitoring FIRST Robotics Competition field status. 2026‑11‑09",
+          "description": "Android and Garmin watch apps for monitoring FIRST Robotics Competition field status. 2026‑11‑09 ⭐1",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -10496,32 +10522,6 @@
             "repo": "myvario",
             "stars": 38,
             "topics": []
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "badminton",
-          "description": "Badminton application for Garmin watches 2026‑08‑27 ⭐37",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Badminton application for Garmin watches",
-            "homepage": "https://apps.garmin.com/en-US/apps/51606451-57e2-4f99-9420-2ba5a80b5df6",
-            "id": 36821858,
-            "language": "Monkey C",
-            "license": "Unlicense",
-            "last_commit": "2026-11-29T15:13:47Z",
-            "open_issues": 4,
-            "owner": "matco",
-            "repo": "badminton",
-            "stars": 37,
-            "topics": [
-              "badminton",
-              "connect-iq",
-              "garmin",
-              "monkey-c"
-            ]
           },
           "first_seen": "2026-08-28T07:03:02.136Z"
         },
@@ -11030,7 +11030,7 @@
         {
           "node_type": "item",
           "title": "garmin-gotchi",
-          "description": "Tamagotchi Gen 1 Emulator for Garmin Instinct 3. 2025‑07‑20 ⭐17",
+          "description": "Tamagotchi Gen 1 Emulator for Garmin Instinct 3. 2025‑07‑20 ⭐18",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -11534,33 +11534,33 @@
           "first_seen": "2026-08-28T07:03:02.136Z"
         },
         {
-          "node_type": "item",
-          "title": "GarminQ",
-          "description": "Highly customizable Daily Diary app for Garmin watches with a built in data visualizer. 2024‑11‑25 ⭐10",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Highly customizable Daily Diary app for Garmin watches with a built in data visualizer.",
-            "homepage": "https://apps.garmin.com/apps/b4a4c26b-3b55-41d5-a760-978704c1b263",
-            "id": 798314123,
-            "language": "Monkey C",
-            "license": "MIT",
-            "last_commit": "2024-11-25T21:26:16Z",
-            "open_issues": 5,
-            "owner": "BleachDev",
-            "repo": "GarminQ",
-            "stars": 10,
-            "topics": [
-              "daily-diary",
-              "experience-sampling-method"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
           "children": [
             {
               "children": [
+                {
+                  "node_type": "item",
+                  "title": "GarminQ",
+                  "description": "Highly customizable Daily Diary app for Garmin watches with a built in data visualizer. 2024‑11‑25 ⭐10",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Highly customizable Daily Diary app for Garmin watches with a built in data visualizer.",
+                    "homepage": "https://apps.garmin.com/apps/b4a4c26b-3b55-41d5-a760-978704c1b263",
+                    "id": 798314123,
+                    "language": "Monkey C",
+                    "license": "MIT",
+                    "last_commit": "2024-11-25T21:26:16Z",
+                    "open_issues": 5,
+                    "owner": "BleachDev",
+                    "repo": "GarminQ",
+                    "stars": 10,
+                    "topics": [
+                      "daily-diary",
+                      "experience-sampling-method"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T07:03:02.136Z"
+                },
                 {
                   "node_type": "item",
                   "title": "Yet-Another-Sailing-App",
@@ -14385,6 +14385,40 @@
       "items": [
         {
           "node_type": "item",
+          "title": "terento",
+          "description": "Free Mac app and web installer for free maps on Garmin watches and Edge bike computers 2026‑11‑29 ⭐36",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Free Mac app and web installer for free maps on Garmin watches and Edge bike computers",
+            "homepage": "https://terento.app",
+            "id": 1340321073,
+            "language": "Python",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T02:21:16Z",
+            "open_issues": 7,
+            "owner": "VooZ2",
+            "repo": "terento",
+            "stars": 36,
+            "topics": [
+              "freizeitkarte",
+              "garmin",
+              "garmin-map",
+              "macos",
+              "macos-app",
+              "maps",
+              "mtp",
+              "opensource",
+              "openstreetmap",
+              "outdoor",
+              "swift",
+              "swiftui"
+            ]
+          },
+          "first_seen": "2026-12-01T12:06:49.353Z"
+        },
+        {
+          "node_type": "item",
           "title": "garmin",
           "description": "Glucose displays for Garmin devices. 2026‑11‑22 ⭐12",
           "children": [],
@@ -14698,6 +14732,98 @@
       "items": [
         {
           "node_type": "item",
+          "title": "monkey-c-rs",
+          "description": "🐒 - Monkey C linter, formatter and coverage together with your best toolbox to work with Monkey C code 2026‑11‑29 ⭐6",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🐒 `rafiki` - Monkey C linter, formatter and coverage together with your best toolbox to work with Monkey C code",
+            "homepage": "https://bombsimon.github.io/monkey-c-rs/",
+            "id": 600734062,
+            "language": "Rust",
+            "license": "MIT",
+            "last_commit": "2026-11-30T22:38:23Z",
+            "open_issues": 25,
+            "owner": "bombsimon",
+            "repo": "monkey-c-rs",
+            "stars": 6,
+            "topics": [
+              "formatter",
+              "garmin",
+              "linter",
+              "monkey-c",
+              "parser"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "connect-iq-mcp",
+          "description": "MCP server for Garmin Connect IQ developers. Read-only by default, asks before anything goes public. 2026‑11‑24",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "MCP server for Garmin Connect IQ developers. Read-only by default, asks before anything goes public.",
+            "homepage": null,
+            "id": 1436094096,
+            "language": "Go",
+            "license": "MIT",
+            "last_commit": "2026-12-01T09:47:22Z",
+            "open_issues": 5,
+            "owner": "idoo",
+            "repo": "connect-iq-mcp",
+            "stars": 0,
+            "topics": [
+              "ai-agents",
+              "claude",
+              "connect-iq",
+              "connectiq",
+              "cursor",
+              "garmin",
+              "garmin-connect-iq",
+              "golang",
+              "indie-dev",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "monkey-c",
+              "watch-face"
+            ]
+          },
+          "first_seen": "2026-11-03T03:59:42.372Z"
+        },
+        {
+          "node_type": "item",
+          "title": "idea-monkeyc",
+          "description": "Garmin Connect IQ development in IntelliJ IDEA: Monkey C, building, the simulator and the debugger 2026‑11‑23 ⭐2",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Garmin Connect IQ development in IntelliJ IDEA: Monkey C, building, the simulator and the debugger",
+            "homepage": "https://plugins.jetbrains.com/plugin/34203-monkey-c/edit",
+            "id": 1360585357,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-23T08:29:02Z",
+            "open_issues": 5,
+            "owner": "dtretyakov",
+            "repo": "idea-monkeyc",
+            "stars": 2,
+            "topics": [
+              "connect-iq",
+              "garmin",
+              "intellij-plugin",
+              "kotlin",
+              "language-server-protocol",
+              "monkey-c",
+              "wearables"
+            ]
+          },
+          "first_seen": "2026-10-13T03:46:57.789Z"
+        },
+        {
+          "node_type": "item",
           "title": "prettier-plugin-monkeyc",
           "description": "A prettier plugin for Garmin monkey-c 2026‑11‑20 ⭐18",
           "children": [],
@@ -14761,33 +14887,6 @@
         },
         {
           "node_type": "item",
-          "title": "monkey-c-rs",
-          "description": "🐒 - Monkey C linter, formatter and coverage together with your best toolbox to work with Monkey C code 2026‑11‑19 ⭐5",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🐒 `rafiki` - Monkey C linter, formatter and coverage together with your best toolbox to work with Monkey C code",
-            "homepage": "https://bombsimon.github.io/monkey-c-rs/",
-            "id": 600734062,
-            "language": "Rust",
-            "license": "MIT",
-            "last_commit": "2026-11-29T17:37:08Z",
-            "open_issues": 23,
-            "owner": "bombsimon",
-            "repo": "monkey-c-rs",
-            "stars": 6,
-            "topics": [
-              "formatter",
-              "garmin",
-              "linter",
-              "monkey-c",
-              "parser"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
           "title": "connectiq-tester",
           "description": "Docker image that can be used to run the tests \"Run No Evil\" of a ConnectIQ application 2026‑11‑19 ⭐11",
           "children": [],
@@ -14811,71 +14910,6 @@
             ]
           },
           "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "connect-iq-mcp",
-          "description": "MCP server for Garmin Connect IQ developers. Read-only by default, asks before anything goes public. 2026‑11‑17",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "MCP server for Garmin Connect IQ developers. Read-only by default, asks before anything goes public.",
-            "homepage": null,
-            "id": 1436094096,
-            "language": "Go",
-            "license": "MIT",
-            "last_commit": "2026-11-24T09:16:13Z",
-            "open_issues": 4,
-            "owner": "idoo",
-            "repo": "connect-iq-mcp",
-            "stars": 0,
-            "topics": [
-              "ai-agents",
-              "claude",
-              "connect-iq",
-              "connectiq",
-              "cursor",
-              "garmin",
-              "garmin-connect-iq",
-              "golang",
-              "indie-dev",
-              "mcp",
-              "mcp-server",
-              "model-context-protocol",
-              "monkey-c",
-              "watch-face"
-            ]
-          },
-          "first_seen": "2026-11-03T03:59:42.372Z"
-        },
-        {
-          "node_type": "item",
-          "title": "idea-monkeyc",
-          "description": "Garmin Connect IQ development in IntelliJ IDEA: Monkey C, building, the simulator and the debugger 2026‑11‑16 ⭐2",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Garmin Connect IQ development in IntelliJ IDEA: Monkey C, building, the simulator and the debugger",
-            "homepage": "https://plugins.jetbrains.com/plugin/34203-monkey-c/edit",
-            "id": 1360585357,
-            "language": "Kotlin",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-23T08:29:02Z",
-            "open_issues": 4,
-            "owner": "dtretyakov",
-            "repo": "idea-monkeyc",
-            "stars": 2,
-            "topics": [
-              "connect-iq",
-              "garmin",
-              "intellij-plugin",
-              "kotlin",
-              "language-server-protocol",
-              "monkey-c",
-              "wearables"
-            ]
-          },
-          "first_seen": "2026-10-13T03:46:57.789Z"
         },
         {
           "node_type": "item",
@@ -15021,7 +15055,7 @@
             "id": 1290342265,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-09-21T21:11:41Z",
+            "last_commit": "2026-11-30T21:01:48Z",
             "open_issues": 0,
             "owner": "bombsimon",
             "repo": "garmin-monkeyc.nvim",
@@ -15517,7 +15551,7 @@
         {
           "node_type": "item",
           "title": "connect-personal-api-python",
-          "description": "Python client and command-line interface for Garmin Connect Personal API. 2026‑11‑20 ⭐112",
+          "description": "Python client and command-line interface for Garmin Connect Personal API. 2026‑11‑20 ⭐123",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15526,11 +15560,11 @@
             "id": 1427399058,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-20T18:55:13Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-30T17:35:47Z",
+            "open_issues": 1,
             "owner": "garmin",
             "repo": "connect-personal-api-python",
-            "stars": 123,
+            "stars": 125,
             "topics": []
           },
           "first_seen": "2026-11-24T07:03:17.270Z"
@@ -15538,7 +15572,7 @@
         {
           "node_type": "item",
           "title": "client",
-          "description": "Platform to keep tracked analytics on garmin apps (installs, uninstall, engagement, etc) 2026‑08‑29",
+          "description": "Platform to keep tracked analytics on garmin apps (installs, uninstall, engagement, etc) 2026‑08‑29 ⭐1",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15566,7 +15600,7 @@
         {
           "node_type": "item",
           "title": "open-location-code",
-          "description": "Open Location Code is a library to generate short codes, called \"plus codes\", that can be used as digital addresses where street addresses don't exist. 2026‑03‑30 ⭐4373",
+          "description": "Open Location Code is a library to generate short codes, called \"plus codes\", that can be used as digital addresses where street addresses don't exist. 2026‑03‑30 ⭐4374",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15720,7 +15754,7 @@
         {
           "node_type": "item",
           "title": "connectiq-apps",
-          "description": "A collection of Connect IQ apps. 2025‑01‑08 ⭐596",
+          "description": "A collection of Connect IQ apps. 2025‑01‑08 ⭐598",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -16215,8 +16249,179 @@
       "items": [
         {
           "node_type": "item",
+          "title": "ai-garmin-trainer",
+          "description": "A private AI coach for your Garmin data. Runs on your Mac with the model you choose. 2026‑11‑29 ⭐3",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A private AI coach for your Garmin data. Runs on your Mac with the model you choose.",
+            "homepage": null,
+            "id": 1337209032,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-01T12:04:27Z",
+            "open_issues": 3,
+            "owner": "eye1",
+            "repo": "ai-garmin-trainer",
+            "stars": 3,
+            "topics": [
+              "ai-coach",
+              "fitness",
+              "garmin",
+              "garmin-connect",
+              "llm",
+              "local-first",
+              "macos",
+              "ollama",
+              "tauri",
+              "training"
+            ]
+          },
+          "first_seen": "2026-12-01T12:06:49.353Z"
+        },
+        {
+          "node_type": "item",
+          "title": "garmin-grafana",
+          "description": "A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long term health trends with Grafana 2026‑11‑29 ⭐3569",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long term health trends with Grafana",
+            "homepage": null,
+            "id": 966098572,
+            "language": "Python",
+            "license": "BSD-3-Clause",
+            "last_commit": "2026-12-01T08:45:58Z",
+            "open_issues": 47,
+            "owner": "arpanghosh8453",
+            "repo": "garmin-grafana",
+            "stars": 3569,
+            "topics": [
+              "database",
+              "garmin",
+              "garmin-api",
+              "garmin-connect",
+              "garmin-data",
+              "garmin-smartwatches",
+              "grafana",
+              "grafana-dashboard",
+              "grafana-influxdb",
+              "influxdb",
+              "python",
+              "python3"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "python-garminconnect",
+          "description": "Python 3 API wrapper for Garmin Connect to get statistics and set activities 2026‑11‑28 ⭐3299",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Python 3 API wrapper for Garmin Connect to get statistics and set activities",
+            "homepage": null,
+            "id": 231597598,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-28T15:19:47Z",
+            "open_issues": 0,
+            "owner": "cyberjunky",
+            "repo": "python-garminconnect",
+            "stars": 3301,
+            "topics": [
+              "fitness",
+              "garmin",
+              "garmin-connect",
+              "garmin-sdk",
+              "health"
+            ]
+          },
+          "first_seen": "2026-09-15T01:49:46.094Z"
+        },
+        {
+          "node_type": "item",
+          "title": "garmin-health-data",
+          "description": "A simple Python CLI to download Garmin Connect data as local files and load them into a SQLite database for analysis 2026‑11‑28 ⭐136",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A simple Python CLI to download Garmin Connect data as local files and load them into a SQLite database for analysis",
+            "homepage": "https://pypi.org/project/garmin-health-data/",
+            "id": 1076284670,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-28T06:50:51Z",
+            "open_issues": 3,
+            "owner": "diegoscarabelli",
+            "repo": "garmin-health-data",
+            "stars": 136,
+            "topics": [
+              "ai-agents",
+              "cli",
+              "etl",
+              "fitdecode",
+              "fitness",
+              "garmin",
+              "garmin-connect",
+              "health-data",
+              "heart-rate",
+              "python",
+              "quantified-self",
+              "sleep-tracking",
+              "sqlite",
+              "wellness"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ble-scale-sync",
+          "description": "Universal BLE Smart Scale bridge. Captures body composition from Renpho, Xiaomi & 20+ others, syncs to Garmin Connect, Strava, MQTT (Home Assistant), InfluxDB, Webhooks, Ntfy & local files (CSV/JSONL). Headless CLI for Raspberry Pi, Linux, macOS & Windows. 2026‑11‑27 ⭐232",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Universal BLE Smart Scale bridge. Captures body composition from Renpho, Xiaomi & 20+ others, syncs to Garmin Connect, Strava, MQTT (Home Assistant), InfluxDB, Webhooks, Ntfy & local files (CSV/JSONL). Headless CLI for Raspberry Pi, Linux, macOS & Windows.",
+            "homepage": "https://blescalesync.dev",
+            "id": 1133724679,
+            "language": "TypeScript",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T06:06:32Z",
+            "open_issues": 20,
+            "owner": "KristianP26",
+            "repo": "ble-scale-sync",
+            "stars": 232,
+            "topics": [
+              "ble",
+              "body-composition",
+              "csv",
+              "garmin",
+              "garmin-connect",
+              "health-data",
+              "home-assistant",
+              "influxdb",
+              "mqtt",
+              "nodejs",
+              "ntfy",
+              "quantified-self",
+              "raspberry-pi",
+              "renpho",
+              "self-hosted",
+              "smart-scale",
+              "strava",
+              "typescript",
+              "webhook",
+              "xiaomi"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
           "title": "Garmin_Local_Archive",
-          "description": "Local database for offline analysis of Garmin health data. Combines Garmin Connect API and GDPR export data with weather, pollen and air quality context from Open-Meteo and Bright Sky. Includes dashboards, Excel reports and a local MCP server for AI-assisted analysis. Export as JSON, CSV and InfluxDB Line Protocol. Windows app, no setup required. 2026‑11‑22 ⭐27",
+          "description": "Local database for offline analysis of Garmin health data. Combines Garmin Connect API and GDPR export data with weather, pollen and air quality context from Open-Meteo and Bright Sky. Includes dashboards, Excel reports and a local MCP server for AI-assisted analysis. Export as JSON, CSV and InfluxDB Line Protocol. Windows app, no setup required. 2026‑11‑27 ⭐29",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -16255,6 +16460,92 @@
         },
         {
           "node_type": "item",
+          "title": "home-assistant-garmin_connect",
+          "description": "This Garmin Connect integration allows you to expose and upload data from and to Garmin Connect to Home Assistant. 2026‑11‑27 ⭐595",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "This Garmin Connect integration allows you to expose and upload data from and to Garmin Connect to Home Assistant.",
+            "homepage": null,
+            "id": 383732864,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-01T06:11:50Z",
+            "open_issues": 3,
+            "owner": "cyberjunky",
+            "repo": "home-assistant-garmin_connect",
+            "stars": 595,
+            "topics": [
+              "garmin-connect",
+              "home-assistant",
+              "home-assistant-component"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GarminDB",
+          "description": "Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks. 2026‑11‑25 ⭐3369",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks.",
+            "homepage": null,
+            "id": 114247830,
+            "language": "Python",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-25T14:59:28Z",
+            "open_issues": 20,
+            "owner": "tcgoetz",
+            "repo": "GarminDB",
+            "stars": 3368,
+            "topics": [
+              "database",
+              "garmin",
+              "health",
+              "jupyter-notebooks",
+              "python",
+              "sqlite"
+            ]
+          },
+          "first_seen": "2026-08-28T07:03:02.136Z"
+        },
+        {
+          "node_type": "item",
+          "title": "garminconnect-js",
+          "description": "Unofficial TypeScript client for Garmin Connect, for Node and Next.js 2026‑11‑24 ⭐8",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Unofficial TypeScript client for Garmin Connect, for Node and Next.js",
+            "homepage": "https://garmin.ficdev.xyz",
+            "id": 1383128333,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-24T12:50:27Z",
+            "open_issues": 1,
+            "owner": "DynamicsNinja",
+            "repo": "garminconnect-js",
+            "stars": 8,
+            "topics": [
+              "fitness",
+              "garmin",
+              "garmin-connect",
+              "gpx",
+              "health",
+              "nextjs",
+              "nodejs",
+              "quantified-self",
+              "strength-training",
+              "typescript",
+              "workouts"
+            ]
+          },
+          "first_seen": "2026-10-20T02:01:39.785Z"
+        },
+        {
+          "node_type": "item",
           "title": "fit",
           "description": "A FIT SDK for decoding and encoding Garmin FIT files in Go supporting FIT Protocol V2. 2026‑11‑21 ⭐183",
           "children": [],
@@ -16283,137 +16574,6 @@
               "golang",
               "protocol",
               "sdk"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "ble-scale-sync",
-          "description": "Universal BLE Smart Scale bridge. Captures body composition from Renpho, Xiaomi & 20+ others, syncs to Garmin Connect, Strava, MQTT (Home Assistant), InfluxDB, Webhooks, Ntfy & local files (CSV/JSONL). Headless CLI for Raspberry Pi, Linux, macOS & Windows. 2026‑11‑19 ⭐230",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Universal BLE Smart Scale bridge. Captures body composition from Renpho, Xiaomi & 20+ others, syncs to Garmin Connect, Strava, MQTT (Home Assistant), InfluxDB, Webhooks, Ntfy & local files (CSV/JSONL). Headless CLI for Raspberry Pi, Linux, macOS & Windows.",
-            "homepage": "https://blescalesync.dev",
-            "id": 1133724679,
-            "language": "TypeScript",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-27T22:45:28Z",
-            "open_issues": 11,
-            "owner": "KristianP26",
-            "repo": "ble-scale-sync",
-            "stars": 232,
-            "topics": [
-              "ble",
-              "body-composition",
-              "csv",
-              "garmin",
-              "garmin-connect",
-              "health-data",
-              "home-assistant",
-              "influxdb",
-              "mqtt",
-              "nodejs",
-              "ntfy",
-              "quantified-self",
-              "raspberry-pi",
-              "renpho",
-              "self-hosted",
-              "smart-scale",
-              "strava",
-              "typescript",
-              "webhook",
-              "xiaomi"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GarminDB",
-          "description": "Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks. 2026‑11‑19 ⭐3368",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks.",
-            "homepage": null,
-            "id": 114247830,
-            "language": "Python",
-            "license": "GPL-2.0",
-            "last_commit": "2026-11-25T14:59:28Z",
-            "open_issues": 19,
-            "owner": "tcgoetz",
-            "repo": "GarminDB",
-            "stars": 3369,
-            "topics": [
-              "database",
-              "garmin",
-              "health",
-              "jupyter-notebooks",
-              "python",
-              "sqlite"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "garmin-health-data",
-          "description": "A simple Python CLI to download Garmin Connect data as local files and load them into a SQLite database for analysis 2026‑11‑17 ⭐134",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A simple Python CLI to download Garmin Connect data as local files and load them into a SQLite database for analysis",
-            "homepage": "https://pypi.org/project/garmin-health-data/",
-            "id": 1076284670,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:50:51Z",
-            "open_issues": 3,
-            "owner": "diegoscarabelli",
-            "repo": "garmin-health-data",
-            "stars": 136,
-            "topics": [
-              "ai-agents",
-              "cli",
-              "etl",
-              "fitdecode",
-              "fitness",
-              "garmin",
-              "garmin-connect",
-              "health-data",
-              "heart-rate",
-              "python",
-              "quantified-self",
-              "sleep-tracking",
-              "sqlite",
-              "wellness"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
-          "title": "home-assistant-garmin_connect",
-          "description": "This Garmin Connect integration allows you to expose and upload data from and to Garmin Connect to Home Assistant. 2026‑11‑17 ⭐591",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "This Garmin Connect integration allows you to expose and upload data from and to Garmin Connect to Home Assistant.",
-            "homepage": null,
-            "id": 383732864,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-27T05:18:53Z",
-            "open_issues": 1,
-            "owner": "cyberjunky",
-            "repo": "home-assistant-garmin_connect",
-            "stars": 595,
-            "topics": [
-              "garmin-connect",
-              "home-assistant",
-              "home-assistant-component"
             ]
           },
           "first_seen": "2026-08-28T07:03:02.136Z"
@@ -16450,39 +16610,6 @@
             ]
           },
           "first_seen": "2026-11-03T03:59:42.372Z"
-        },
-        {
-          "node_type": "item",
-          "title": "garminconnect-js",
-          "description": "Unofficial TypeScript client for Garmin Connect, for Node and Next.js 2026‑11‑16 ⭐7",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Unofficial TypeScript client for Garmin Connect, for Node and Next.js",
-            "homepage": "https://garmin.ficdev.xyz",
-            "id": 1383128333,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-24T12:50:27Z",
-            "open_issues": 1,
-            "owner": "DynamicsNinja",
-            "repo": "garminconnect-js",
-            "stars": 8,
-            "topics": [
-              "fitness",
-              "garmin",
-              "garmin-connect",
-              "gpx",
-              "health",
-              "nextjs",
-              "nodejs",
-              "quantified-self",
-              "strength-training",
-              "typescript",
-              "workouts"
-            ]
-          },
-          "first_seen": "2026-10-20T02:01:39.785Z"
         },
         {
           "node_type": "item",
@@ -16579,40 +16706,6 @@
         },
         {
           "node_type": "item",
-          "title": "garmin-grafana",
-          "description": "A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long term health trends with Grafana 2026‑11‑08 ⭐3563",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long term health trends with Grafana",
-            "homepage": null,
-            "id": 966098572,
-            "language": "Python",
-            "license": "BSD-3-Clause",
-            "last_commit": "2026-11-29T08:49:15Z",
-            "open_issues": 47,
-            "owner": "arpanghosh8453",
-            "repo": "garmin-grafana",
-            "stars": 3568,
-            "topics": [
-              "database",
-              "garmin",
-              "garmin-api",
-              "garmin-connect",
-              "garmin-data",
-              "garmin-smartwatches",
-              "grafana",
-              "grafana-dashboard",
-              "grafana-influxdb",
-              "influxdb",
-              "python",
-              "python3"
-            ]
-          },
-          "first_seen": "2026-08-28T07:03:02.136Z"
-        },
-        {
-          "node_type": "item",
           "title": "openivity.github.io",
           "description": "An open-source fitness analytic platform offering data visualization (with OpenStreetMap), edit, convert, and combine multiple FIT, GPX, and TCX activity files. 100% client-side power! (WebAssembly) 2026‑11‑08 ⭐44",
           "children": [],
@@ -16691,35 +16784,8 @@
         },
         {
           "node_type": "item",
-          "title": "python-garminconnect",
-          "description": "Python 3 API wrapper for Garmin Connect to get statistics and set activities 2026‑10‑31 ⭐3284",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Python 3 API wrapper for Garmin Connect to get statistics and set activities",
-            "homepage": null,
-            "id": 231597598,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-28T15:19:47Z",
-            "open_issues": 0,
-            "owner": "cyberjunky",
-            "repo": "python-garminconnect",
-            "stars": 3298,
-            "topics": [
-              "fitness",
-              "garmin",
-              "garmin-connect",
-              "garmin-sdk",
-              "health"
-            ]
-          },
-          "first_seen": "2026-09-15T01:49:46.094Z"
-        },
-        {
-          "node_type": "item",
           "title": "garmin-givemydata",
-          "description": "It's YOUR data. Take it back. Get your Garmin Connect data into a local SQLite database and AI ready (MCP server) 2026‑10‑20 ⭐173",
+          "description": "It's YOUR data. Take it back. Get your Garmin Connect data into a local SQLite database and AI ready (MCP server) 2026‑10‑20 ⭐175",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -16732,7 +16798,7 @@
             "open_issues": 4,
             "owner": "nrvim",
             "repo": "garmin-givemydata",
-            "stars": 175,
+            "stars": 177,
             "topics": []
           },
           "first_seen": "2026-09-11T01:23:58.354Z"
@@ -16961,7 +17027,7 @@
         {
           "node_type": "item",
           "title": "garminexport",
-          "description": "[DEPRECATED] Garmin Connect activity exporter and backup tool 2026‑05‑19 ⭐563",
+          "description": "[DEPRECATED] Garmin Connect activity exporter and backup tool 2026‑05‑19 ⭐561",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -17114,7 +17180,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:27:53.476Z",
+    "last_updated": "2026-12-01T12:06:49.353Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Garmin application, both for Garmin devices and other tools",
@@ -17122,7 +17188,7 @@
       "id": 749416501,
       "language": "Rust",
       "license": "WTFPL",
-      "last_commit": "2026-11-25T20:43:38Z",
+      "last_commit": "2026-11-30T05:56:44Z",
       "open_issues": 2,
       "owner": "bombsimon",
       "repo": "awesome-garmin",
@@ -17136,7 +17202,7 @@
         "monkey-c"
       ]
     },
-    "original_repository_sha": "82222630e498e26d0b391493fb5b37904cc02a55",
+    "original_repository_sha": "979044c73cea6f4338316494a206565693b57a7b",
     "enhanced_repository": "enhansome/enhansome-garmin",
     "enhanced_repository_description": null,
     "title": "Awesome Garmin with stars"
